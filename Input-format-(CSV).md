@@ -2,5 +2,5 @@ A Comma-Separated Values (CSV) file format is a delimited text file that uses a 
 
 If you prepare your own data you can check it on:
 
-* https://csvlint.io/ 
-* https://toolkitbay.com/tkb/tool/csv-validator 
+* [CSVLint](https://csvlint.io/) 
+* [TKB CSV Validator & Linter](https://toolkitbay.com/tkb/tool/csv-validator)
