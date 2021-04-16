@@ -1,4 +1,4 @@
-# Run Molstruct from sources
+## Run Molstruct from sources
 
 1. Clone this repository:
 
@@ -15,7 +15,7 @@ cd molstruct
 python -m molstruct
 ```
 
-# Local Docker build
+## Local Docker build
 
 You need [Docker](https://docs.docker.com/engine/install/) installed.
 
